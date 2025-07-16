@@ -1,0 +1,42 @@
+body{
+    height:100%;
+    width: 100%;
+}
+.body_child{
+    background-color: blanchedalmond;
+    width: 50%;
+    height: 50%;
+    border-style: inset;
+    /*border-right: 40px;
+    border-top:30px;*/
+    border-width: 50px 40px 50px 40px;
+    color: rgb(55, 15, 230);
+    font-size: 100%;
+    border-color: black green yellow;
+    border-top-style: dotted;
+}
+.div_child{
+    background-color: aqua;
+    width: 50%;
+    height: 50%;
+}
+/*styling of nwe file box into box*/
+
+div.child1{
+    background-color: aqua;
+    border: 15px inset black;
+}
+div.child2{
+   background-color: rgb(96, 176, 42);
+    border: 25px inset rgb(173, 82, 102);
+   
+}
+div.child3{
+    background-color: rgb(205, 207, 72);
+    border: 15px outset rgb(68, 162, 93);
+}
+div.child4{
+    background-color: rgb(168, 36, 180);
+    border: 35px inset rgb(143, 157, 150);
+    padding-left: 30px;
+}

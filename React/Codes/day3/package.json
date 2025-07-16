@@ -1,0 +1,23 @@
+{
+  "name": "day3",
+  "version": "1.0.0",
+  
+  "scripts": {
+    "Lesgo": "parcel appday3.html",
+    "build": "parcel build appday3.html",
+    "sweep": "rm -rf .parcel-cache dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "parcel": "^2.12.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "process": "^0.11.10"
+  }
+}

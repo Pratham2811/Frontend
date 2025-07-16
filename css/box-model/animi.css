@@ -1,0 +1,15 @@
+div.name{
+    
+    color: black;
+    margin: 600px;
+}
+body{
+    background-image: url(backgroundimg.avif);
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 100%;
+    background-color: lightcyan;
+    width: 100%;
+    background-size: cover;
+
+}

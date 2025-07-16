@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+.parent{
+    background-color:gray;
+    height: 2rem;
+    width: 7rem;
+    display: flex;
+    border: solid black 1px;
+    border-radius: 1rem;
+    margin-left: 10rem;
+    justify-content: baseline;
+    align-items: center;
+    cursor: pointer;
+
+}
+.child1{
+    background-color: brown;
+    width: 25%;
+    height: 75%;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0 0.5rem;
+
+
+}
+.child2{
+    font-size: 0.7rem;
+}
+#ON{
+
+}
+#OFF{
+    
+}

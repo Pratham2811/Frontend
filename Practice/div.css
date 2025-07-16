@@ -1,0 +1,67 @@
+div{
+   /* height: 300px;
+    width:300px;
+    background-color: aqua;
+    margin-left: 100px;*/
+    display: inline-block;
+    width: 50%;
+}
+h1{
+    text-decoration:line-through;
+    text-transform: uppercase;
+    position:sticky;
+    top:0%;
+    right: 0%;
+    left: 70%;
+    bottom:100%;
+}
+.display{
+    width: 50%;
+    position:fixed;
+    left: 50%;
+    background-attachment: scroll;
+
+
+}
+.flex{
+    background-color: aqua;
+    display: flex;
+    height: 400px;
+    width: 400px;
+    /*justify-content: space-around;
+    align-items: center;*/
+
+}
+#box1{
+    background-color: blueviolet;
+    width: 20%;
+    height: 20%;
+
+}
+#box2{
+    background-color: rgb(73, 95, 71);
+    width: 20%;
+    height: 20%;
+    
+}
+#box3{
+    background-color: rgb(226, 67, 43);
+    width: 20%;
+    height: 20%;
+    
+}
+body{
+    height: 200%;
+
+}
+#main{
+    background-color: rgb(102,110,222);
+    height: 50%;
+
+}
+#elem{
+    background-color: rgb(189, 226, 43);
+}
+.elem{
+    
+}

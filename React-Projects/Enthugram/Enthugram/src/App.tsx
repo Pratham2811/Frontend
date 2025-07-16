@@ -1,0 +1,28 @@
+import { Route, Routes } from "react-router-dom";
+import "./index.css";
+//import "./global.css"
+import { Home } from "./_root/pages";
+import SignUpForm from "./_auth/forms/SignUpForm";
+import SignInForm from "./_auth/forms/SignInForm";
+import AuthLayout from "./_auth/AuthLayout";
+import RootLayout from "./_root/RootLayout";
+
+const App = () => {
+  return (
+    <>
+      <main className="flex h-screen">
+        <Routes>
+          <Route element={<AuthLayout />}>
+            <Route path="/sign-in" element={<SignInForm />}></Route>
+            <Route path="/sign-up" element={<SignUpForm />} />
+          </Route>
+          <Route element={<RootLayout />}>
+            <Route path="/" element={<Home />}></Route>
+          </Route>
+        </Routes>
+      </main>
+    </>
+  );
+};
+
+export default App;

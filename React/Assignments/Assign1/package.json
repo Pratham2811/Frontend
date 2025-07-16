@@ -1,0 +1,29 @@
+{
+  "name": "assign1",
+  "version": "1.0.0",
+  "description": "A simple project setup with Parcel, React, and React-DOM",
+ 
+  "scripts": {
+    "start": "parcel app.js",
+    "build": "parcel build src/app.html",
+    "clean": "rm -rf .parcel-cache dist",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["parcel", "react", "setup"],
+  "author": "Your Name",
+  "license": "ISC",
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "parcel": "^2.12.0"
+  },
+  "browserslist": [
+    "> 0.2%",
+    "not dead",
+    "not op_mini all",
+    "last 10 versions"
+]
+
+}

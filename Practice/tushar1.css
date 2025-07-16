@@ -1,0 +1,85 @@
+html, body {
+    margin: 0;
+    padding-left: 20px;
+    padding-top: 10px;
+    box-sizing: border-box;
+}
+
+#main {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    margin-left: 100px;
+    overflow: hidden;
+    box-sizing: border-box;
+}
+
+#right {
+    width: 10%;
+    height: 100vh;
+    padding: 0;
+}
+
+#big1 {
+    margin-bottom: 150px;
+}
+
+#big2 {
+    margin-bottom: 150px;
+}
+
+img {
+    margin: 0;
+    height: 15%;
+    width: 100%;
+    image-rendering: -webkit-optimize-contrast;
+    align-self: baseline;
+}
+
+h3 {
+    color: rgb(235, 167, 30);
+    font-size: 25px;
+    font-weight: 700;
+    margin-top: 20px;
+    margin-bottom: 0;
+}
+
+#left {
+    width: 75%;
+    height: 100%;
+    margin-left: 100px;
+}
+
+#site1, #site2, #site3, #site4 {
+    font-size: 16px;
+    font-weight: 600;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+#site1 {
+    height: 20%;
+}
+
+#site2 {
+    height: 25%;
+}
+
+#site3 {
+    height: 25%;
+}
+
+#site4 {
+    height: 20%;
+}
+
+#site1 p, #site2 p, #site3 p, #site4 p {
+    margin: 0;
+}
+
+.green {
+    color: rgb(94, 180, 8);
+}
+
+h2 {
+    margin-left: 100px;
+}

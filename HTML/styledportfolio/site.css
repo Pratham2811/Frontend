@@ -1,0 +1,41 @@
+hr{
+    height:0px;
+    width: 7%;
+
+    border-style:none;
+    border-top-style: dotted;
+    border-color:grey;
+    border-width:10px;
+}
+.legend{
+    color:rgb(31, 221, 161) ;
+    height: 17px;
+    width: 300%;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+#name{
+    color:rgb(31, 221, 161);
+    height: 25%px;
+    width: 30%;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 40px;
+    border: 15px inset grey;
+    padding: 5px;
+    background-color: #76885B;
+    margin-left: 70px;
+}
+.intro{
+    font-size: 20px;
+    color: rgb(80, 79, 79);
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    margin-left: 70px;
+}
+body{
+    background-color: rgb(186, 225, 230);
+   
+}
+#border{
+    border:5px solid black;
+    border-radius: 250px;
+}
