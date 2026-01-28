@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glowing Flower for You ✨</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: radial-gradient(circle at center, #0a0a0a 0%, #000000 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            font-family: 'Arial', sans-serif;
+        }
+
+        .flower-container {
+            position: relative;
+            width: 300px;
+            height: 300px;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .flower {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            animation: rotate 20s linear infinite;
+        }
+
+        .petal {
+            position: absolute;
+            width: 60px;
+            height: 120px;
+            background: linear-gradient(45deg, #ff1493, #ff69b4, #ffc0cb);
+            border-radius: 50% 50% 50% 50% / 60% 60% 40% 40%;
+            top: 50%;
+            left: 50%;
+            transform-origin: 50% 100%;
+            box-shadow: 
+                0 0 20px rgba(255, 20, 147, 0.8),
+                0 0 40px rgba(255, 20, 147, 0.6),
+                0 0 60px rgba(255, 20, 147, 0.4);
+            animation: petalGlow 3s ease-in-out infinite alternate;
+        }
+
+        .petal:nth-child(1) {
+            transform: translate(-50%, -100%) rotate(0deg);
+        }
+
+        .petal:nth-child(2) {
+            transform: translate(-50%, -100%) rotate(60deg);
+        }
+
+        .petal:nth-child(3) {
+            transform: translate(-50%, -100%) rotate(120deg);
+        }
+
+        .petal:nth-child(4) {
+            transform: translate(-50%, -100%) rotate(180deg);
+        }
+
+        .petal:nth-child(5) {
+            transform: translate(-50%, -100%) rotate(240deg);
+        }
+
+        .petal:nth-child(6) {
+            transform: translate(-50%, -100%) rotate(300deg);
+        }
+
+        .center {
+            position: absolute;
+            width: 40px;
+            height: 40px;
+            background: radial-gradient(circle, #ffd700, #ffb347);
+            border-radius: 50%;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            box-shadow: 
+                0 0 30px rgba(255, 215, 0, 0.9),
+                0 0 60px rgba(255, 215, 0, 0.6),
+                inset 0 0 20px rgba(255, 179, 71, 0.8);
+            animation: centerPulse 2s ease-in-out infinite alternate;
+        }
+
+        .stem {
+            position: absolute;
+            width: 8px;
+            height: 150px;
+            background: linear-gradient(to bottom, #228b22, #006400);
+            border-radius: 4px;
+            top: 70%;
+            left: 50%;
+            transform: translateX(-50%);
+            box-shadow: 
+                0 0 10px rgba(34, 139, 34, 0.6),
+                inset 2px 0 4px rgba(0, 100, 0, 0.8);
+            animation: stemSway 4s ease-in-out infinite;
+        }
+
+        .leaf {
+            position: absolute;
+            width: 30px;
+            height: 60px;
+            background: linear-gradient(45deg, #228b22, #32cd32);
+            border-radius: 50% 10% 50% 10%;
+            box-shadow: 0 0 15px rgba(34, 139, 34, 0.5);
+            animation: leafFlutter 5s ease-in-out infinite;
+        }
+
+        .leaf:nth-child(1) {
+            top: 30%;
+            left: -15px;
+            transform: rotate(-30deg);
+        }
+
+        .leaf:nth-child(2) {
+            top: 50%;
+            right: -15px;
+            transform: rotate(30deg);
+        }
+
+        .sparkle {
+            position: absolute;
+            width: 4px;
+            height: 4px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 50%;
+            animation: sparkle 2s ease-in-out infinite;
+        }
+
+        .sparkle:nth-child(1) {
+            top: 20%;
+            left: 30%;
+            animation-delay: 0s;
+        }
+
+        .sparkle:nth-child(2) {
+            top: 40%;
+            right: 25%;
+            animation-delay: 0.5s;
+        }
+
+        .sparkle:nth-child(3) {
+            bottom: 30%;
+            left: 20%;
+            animation-delay: 1s;
+        }
+
+        .sparkle:nth-child(4) {
+            top: 60%;
+            right: 30%;
+            animation-delay: 1.5s;
+        }
+
+        .message {
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(255, 182, 193, 0.8);
+            font-size: 18px;
+            text-align: center;
+            animation: messageGlow 3s ease-in-out infinite alternate;
+        }
+
+        /* Animations */
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        @keyframes petalGlow {
+            0% { 
+                box-shadow: 
+                    0 0 20px rgba(255, 20, 147, 0.8),
+                    0 0 40px rgba(255, 20, 147, 0.6),
+                    0 0 60px rgba(255, 20, 147, 0.4);
+            }
+            100% { 
+                box-shadow: 
+                    0 0 30px rgba(255, 20, 147, 1),
+                    0 0 60px rgba(255, 20, 147, 0.8),
+                    0 0 90px rgba(255, 20, 147, 0.6);
+            }
+        }
+
+        @keyframes centerPulse {
+            0% { transform: translate(-50%, -50%) scale(1); }
+            100% { transform: translate(-50%, -50%) scale(1.2); }
+        }
+
+        @keyframes stemSway {
+            0%, 100% { transform: translateX(-50%) rotate(0deg); }
+            25% { transform: translateX(-50%) rotate(2deg); }
+            75% { transform: translateX(-50%) rotate(-2deg); }
+        }
+
+        @keyframes leafFlutter {
+            0%, 100% { transform: rotate(-30deg) scale(1); }
+            50% { transform: rotate(-35deg) scale(1.1); }
+        }
+
+        .leaf:nth-child(2) {
+            animation-name: leafFlutterRight;
+        }
+
+        @keyframes leafFlutterRight {
+            0%, 100% { transform: rotate(30deg) scale(1); }
+            50% { transform: rotate(35deg) scale(1.1); }
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 0; transform: scale(0); }
+            50% { opacity: 1; transform: scale(1); }
+        }
+
+        @keyframes messageGlow {
+            0% { 
+                color: rgba(255, 182, 193, 0.8);
+                text-shadow: 0 0 10px rgba(255, 182, 193, 0.5);
+            }
+            100% { 
+                color: rgba(255, 182, 193, 1);
+                text-shadow: 0 0 20px rgba(255, 182, 193, 0.8);
+            }
+        }
+
+        /* Particle effects */
+        .particle {
+            position: absolute;
+            width: 2px;
+            height: 2px;
+            background: rgba(255, 182, 193, 0.7);
+            border-radius: 50%;
+            animation: particleFloat 8s linear infinite;
+        }
+
+        .particle:nth-child(1) {
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .particle:nth-child(2) {
+            top: 20%;
+            right: 15%;
+            animation-delay: 2s;
+        }
+
+        .particle:nth-child(3) {
+            bottom: 20%;
+            left: 20%;
+            animation-delay: 4s;
+        }
+
+        .particle:nth-child(4) {
+            bottom: 10%;
+            right: 20%;
+            animation-delay: 6s;
+        }
+
+        @keyframes particleFloat {
+            0% { 
+                opacity: 0;
+                transform: translateY(0) rotate(0deg);
+            }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { 
+                opacity: 0;
+                transform: translateY(-100vh) rotate(360deg);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="flower-container">
+        <div class="flower">
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="petal"></div>
+            <div class="center"></div>
+        </div>
+        
+        <div class="stem">
+            <div class="leaf"></div>
+            <div class="leaf"></div>
+        </div>
+        
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+        <div class="sparkle"></div>
+    </div>
+
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+    <div class="particle"></div>
+
+    <div class="message">Made with love 💕</div>
+</body>
+</html>

@@ -1,24 +1,50 @@
-# dependencies
+# =========================
+# Dependencies
+# =========================
 node_modules/
 
-# build output
+# =========================
+# Build outputs
+# =========================
 dist/
 build/
 .parcel-cache/
 
-# dotenv environment variables
+# =========================
+# Environment variables
+# =========================
 .env
-.env.*  # handles files like .env.development, .env.production
+.env.*
+!.env.example   # keep example env if you want
 
-# logs
+# =========================
+# Logs
+# =========================
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+pnpm-debug.log*
 
-# editor settings
+# =========================
+# Editor / IDE settings
+# =========================
 .vscode/
 .idea/
 
-# OS-generated files
-React/BuildingApp/
+# =========================
+# OS generated files
+# =========================
+.DS_Store
+Thumbs.db
 
+# =========================
+# React / Frontend specific
+# =========================
+coverage/
+.eslintcache
+
+# =========================
+# Optional: Ignore entire app folder
+# (ONLY if you really don't want it tracked)
+# =========================
+# React/BuildingApp/
